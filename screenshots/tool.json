@@ -1,8 +1,0 @@
-{
-  "id": "screenshots",
-  "name": "Screenshot Renamer",
-  "version": "1.0.0",
-  "author": "Justin Case",
-  "description": "Renames screenshots by date and an OCR label, with preview and undo.",
-  "source": "https://github.com/JustinCaseCoding/SCR_screenshots"
-}
